@@ -1,0 +1,7 @@
+Name: PyYAML
+Upstream git: https://github.com/yaml/pyyaml
+URL: http://pyyaml.org/
+Description:
+
+YAML (Yet Another Markup Language) parser and emitter for Python.
+
