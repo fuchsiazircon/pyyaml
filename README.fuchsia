@@ -1,5 +1,7 @@
 Name: PyYAML
-Upstream git: https://github.com/yaml/pyyaml
+License: MIT
+License File: LICENSE
+Upstream Git: https://github.com/yaml/pyyaml
 URL: http://pyyaml.org/
 Description:
 
