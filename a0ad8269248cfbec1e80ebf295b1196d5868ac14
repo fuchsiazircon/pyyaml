@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "193075b9_2fb3b019",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-03-03T21:29:21Z",
+      "side": 1,
+      "message": "Since this file is added in Fuchsia and doesn\u0027t exist upstream, I suggest following the recommendation of noting this in README.fuchsia.\nSee also:\nhttps://fuchsia.dev/fuchsia-src/contribute/governance/policy/open-source-licensing-policies\nhttps://fuchsia.dev/fuchsia-src/concepts/source_code/third-party-metadata",
+      "revId": "a0ad8269248cfbec1e80ebf295b1196d5868ac14",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
