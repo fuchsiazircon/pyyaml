@@ -16,6 +16,24 @@
       "message": "Since this file is added in Fuchsia and doesn\u0027t exist upstream, I suggest following the recommendation of noting this in README.fuchsia.\nSee also:\nhttps://fuchsia.dev/fuchsia-src/contribute/governance/policy/open-source-licensing-policies\nhttps://fuchsia.dev/fuchsia-src/concepts/source_code/third-party-metadata",
       "revId": "a0ad8269248cfbec1e80ebf295b1196d5868ac14",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac6837a8_74091934",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46390
+      },
+      "writtenOn": "2021-03-03T21:35:59Z",
+      "side": 1,
+      "message": "Thanks for the links, TIL about README.fuchsia and `Local Modifications:`, added a clause here. Will fix the other two repos in a sec.",
+      "parentUuid": "193075b9_2fb3b019",
+      "revId": "a0ad8269248cfbec1e80ebf295b1196d5868ac14",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
