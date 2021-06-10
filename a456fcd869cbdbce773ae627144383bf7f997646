@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c8402d7_ee80aac8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 23874
+      },
+      "writtenOn": "2021-06-10T18:23:49Z",
+      "side": 1,
+      "message": "Hi Danny, I\u0027ve never worked with this ",
+      "revId": "a456fcd869cbdbce773ae627144383bf7f997646",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a7862507_36a69316",
+        "filename": "OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 23874
+      },
+      "writtenOn": "2021-06-10T18:23:49Z",
+      "side": 1,
+      "message": "Let\u0027s make this look like the //src/flutter/OWNERS:\n\n```\ninclude /src/dart/OWNERS\n\ndworsham@google.com\n\n# COMPONENT: FlutteronFuchsia\n```",
+      "revId": "a456fcd869cbdbce773ae627144383bf7f997646",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
