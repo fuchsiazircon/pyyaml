@@ -69,6 +69,24 @@
       "message": "Let\u0027s make this look like the //src/flutter/OWNERS:\n\n```\ninclude /src/dart/OWNERS\n\ndworsham@google.com\n\n# COMPONENT: FlutteronFuchsia\n```",
       "revId": "a456fcd869cbdbce773ae627144383bf7f997646",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b7929ac_42f83848",
+        "filename": "OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 48504
+      },
+      "writtenOn": "2021-06-15T14:19:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a7862507_36a69316",
+      "revId": "a456fcd869cbdbce773ae627144383bf7f997646",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
