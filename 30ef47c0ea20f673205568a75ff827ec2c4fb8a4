@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "163782a3_9fc7cef4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24295
+      },
+      "writtenOn": "2021-10-15T18:47:43Z",
+      "side": 1,
+      "message": "Can we add a README.fuchsia to this merge? ",
+      "revId": "30ef47c0ea20f673205568a75ff827ec2c4fb8a4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
